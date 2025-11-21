@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Training Roadmap for CSR Executives | Cephus Business Consulting Inc.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --deep-blue: #0F253F;
+      --royal-blue: #1F68C0;
+      --light-blue: #6EC1E4;
+      --silver-gray: #D9D9D9;
+    }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    input[type="checkbox"] { accent-color: var(--royal-blue); }
+    .gradient-header { background: linear-gradient(135deg, var(--deep-blue) 0%, var(--royal-blue) 100%); }
+    .checked-course { text-decoration: line-through; color: var(--silver-gray); }
+  </style>
+</head>
+<body class="bg-white min-h-screen p-6">
+
+  <!-- Header -->
+  <div class="gradient-header rounded-xl p-8 mb-6 shadow-lg">
+    <div class="flex items-center gap-4 mb-4">
+      <div class="bg-white rounded-lg px-3 py-2 flex items-center justify-center">
+        <span style="color: #0F253F; font-weight: bold; font-size: 20px;">CBC</span>
+      </div>
+      <div>
+        <h1 class="text-3xl font-bold text-white">AI Training Roadmap</h1>
+        <p style="color: #6EC1E4" class="text-lg">for CSR Executives</p>
+      </div>
+    </div>
+    <p class="text-sm text-white opacity-80 max-w-3xl mb-6">Deploy AI systems that predict outcomes, automate operations across 3,000+ locations, and prove ROI on community investment.</p>
+    
+    <!-- Progress Bar -->
+    <div class="rounded-full h-4 overflow-hidden" style="background-color: rgba(255,255,255,0.2);">
+      <div id="progressBar" class="h-full transition-all duration-500" style="width: 0%; background-color: #6EC1E4;"></div>
+    </div>
+    <p id="progressText" class="text-sm text-white opacity-80 mt-2">0 of 11 courses completed</p>
+  </div>
+
+  <!-- Timeline -->
+  <div class="bg-white rounded-lg p-4 shadow mb-6 border" style="border-color: #D9D9D9;">
+    <h2 class="font-bold mb-3" style="color: #0F253F;">6-Month Timeline</h2>
+    <div class="flex flex-wrap gap-2">
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 1: Harvard + Wharton</span>
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 2: Wharton + GIS</span>
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 3: GIS + Custom GPT + Prompts</span>
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 4: Make.com + Berkeley</span>
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 5: Berkeley + Power BI + Forecasting</span>
+      <span class="rounded-full px-3 py-1 text-xs" style="background-color: #D9D9D9; color: #0F253F;">Month 6: MIT Sloan + Market Analysis</span>
+    </div>
+  </div>
+
+  <!-- Phase 1 -->
+  <div class="bg-white rounded-xl shadow-lg mb-6 overflow-hidden border" style="border-color: #D9D9D9;">
+    <div class="text-white p-4" style="background-color: #1F68C0;">
+      <div class="flex items-center gap-3">
+        <span class="rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm bg-white" style="color: #0F253F;">1</span>
+        <div>
+          <h2 class="font-bold text-lg">AI-Powered Predictive Analytics & Strategic Foundations</h2>
+          <p class="text-sm opacity-90">Forecast program outcomes and identify high-impact opportunities</p>
+        </div>
+      </div>
+    </div>
+    <div class="p-4">
+      <!-- Course 1a -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="1a">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">AI for Marketing Transformation</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Harvard</span>
+              <span class="text-xs px-2 py-0.5 rounded text-white" style="background-color: #1F68C0;">Corporate (~$1,200)</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Forecast community event attendance, personalize operator outreach, predict partnership success rates</p>
+            <a href="https://professional.dce.harvard.edu/programs/ai-marketing-course/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 1b -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="1b">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">AI for Business Specialization</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Wharton/Coursera</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">~$50/month</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Apply to nonprofit vetting, grant allocation, program ROI forecasting</p>
+            <a href="https://www.coursera.org/specializations/ai-for-business-wharton" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 1c -->
+      <div class="py-3" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="1c">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Geographic Information Systems (GIS)</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">UC Davis/Coursera</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">~$50/month</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Map community needs across 3,000+ locations, identify where to expand programs</p>
+            <a href="https://www.coursera.org/specializations/gis" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Wins -->
+      <div class="mt-4 rounded-lg p-3" style="background-color: #F5F7FA;">
+        <p class="text-xs font-semibold uppercase mb-2" style="color: #1F68C0;">Quick-Win Projects</p>
+        <p class="text-sm mb-1" style="color: #0F253F;">✓ Create predictive model: Which nonprofits will have highest ROI for awards?</p>
+        <p class="text-sm" style="color: #0F253F;">✓ Build geospatial heat map: Food insecurity + restaurant proximity analysis</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phase 2 -->
+  <div class="bg-white rounded-xl shadow-lg mb-6 overflow-hidden border" style="border-color: #D9D9D9;">
+    <div class="p-4" style="background-color: #6EC1E4;">
+      <div class="flex items-center gap-3">
+        <span class="rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm bg-white" style="color: #0F253F;">2</span>
+        <div>
+          <h2 class="font-bold text-lg" style="color: #0F253F;">Custom AI Tools & Workflow Automation</h2>
+          <p class="text-sm" style="color: #0F253F;">Build AI assistants and automate multi-location operations</p>
+        </div>
+      </div>
+    </div>
+    <div class="p-4">
+      <!-- Course 2a -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="2a">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Custom GPT Mastery</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Udemy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">$10-20</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Create GPTs trained on your brand voice, CSR policies, past grant narratives</p>
+            <a href="https://www.udemy.com/course/custom-gpt-complete-guide-to-build-your-own-chatgpt/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 2b -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="2b">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Prompt Engineering for Business</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Udemy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">$10-20</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Build prompt libraries for community assessments, event planning, Board presentations</p>
+            <a href="https://www.udemy.com/course/chatgpt-generative-ai-prompt-engineering-for-business/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 2c -->
+      <div class="py-3" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="2c">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Certified Automation Builder</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Make.com Academy</span>
+              <span class="text-xs px-2 py-0.5 rounded text-white" style="background-color: #6EC1E4;">FREE</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Automate food donation logistics, volunteer scheduling, grant tracking</p>
+            <a href="https://academy.make.com/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Wins -->
+      <div class="mt-4 rounded-lg p-3" style="background-color: #F5F7FA;">
+        <p class="text-xs font-semibold uppercase mb-2" style="color: #1F68C0;">Quick-Win Projects</p>
+        <p class="text-sm mb-1" style="color: #0F253F;">✓ Deploy Custom GPT: 'CSR Grant Writer' trained on winning narratives</p>
+        <p class="text-sm" style="color: #0F253F;">✓ Automate Shared Table workflow: Surplus food → shelter matching → impact tracking</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phase 3 -->
+  <div class="bg-white rounded-xl shadow-lg mb-6 overflow-hidden border" style="border-color: #D9D9D9;">
+    <div class="text-white p-4" style="background-color: #1F68C0;">
+      <div class="flex items-center gap-3">
+        <span class="rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm bg-white" style="color: #0F253F;">3</span>
+        <div>
+          <h2 class="font-bold text-lg">Advanced Analytics & Real-Time Dashboards</h2>
+          <p class="text-sm opacity-90">Master predictive modeling and build executive-level impact dashboards</p>
+        </div>
+      </div>
+    </div>
+    <div class="p-4">
+      <!-- Course 3a -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="3a">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Marketing Analytics and AI</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">UC Berkeley</span>
+              <span class="text-xs px-2 py-0.5 rounded text-white" style="background-color: #1F68C0;">Corporate (~$3,500)</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Forecast program outcomes, segment communities by need, measure cost-per-impact</p>
+            <a href="https://em-executive.berkeley.edu/marketing-analytics" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 3b -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="3b">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">Power BI Complete Course</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Udemy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">$10-20</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Create executive dashboards tracking meals, grants, team members impacted</p>
+            <a href="https://www.udemy.com/course/microsoft-power-bi-up-running-with-power-bi-desktop/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 3c -->
+      <div class="py-3" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="3c">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">AI Sales Forecasting & Market Analysis</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Udemy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">$10-20</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Forecast meal distribution, predict seasonal volunteer availability</p>
+            <a href="https://www.udemy.com/course/ai-sales-forecasting-market-analysis/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Wins -->
+      <div class="mt-4 rounded-lg p-3" style="background-color: #F5F7FA;">
+        <p class="text-xs font-semibold uppercase mb-2" style="color: #1F68C0;">Quick-Win Projects</p>
+        <p class="text-sm mb-1" style="color: #0F253F;">✓ Launch live CSR dashboard for C-suite: Real-time meals, grants, volunteer hours</p>
+        <p class="text-sm" style="color: #0F253F;">✓ Build predictive model: Q4 forecast vs. annual target with confidence intervals</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phase 4 -->
+  <div class="bg-white rounded-xl shadow-lg mb-6 overflow-hidden border" style="border-color: #D9D9D9;">
+    <div class="text-white p-4" style="background-color: #0F253F;">
+      <div class="flex items-center gap-3">
+        <span class="rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm bg-white" style="color: #0F253F;">4</span>
+        <div>
+          <h2 class="font-bold text-lg">AI for Corporate CSR Strategy & Stakeholder Communication</h2>
+          <p class="text-sm opacity-90">Use AI to communicate impact to C-suite, Board, and external stakeholders</p>
+        </div>
+      </div>
+    </div>
+    <div class="p-4">
+      <!-- Course 4a -->
+      <div class="py-3 border-b" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="4a">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">AI: Implications for Business Strategy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">MIT Sloan</span>
+              <span class="text-xs px-2 py-0.5 rounded text-white" style="background-color: #1F68C0;">Corporate (~$3,200)</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Build business case for AI investment in CSR, align with corporate strategy</p>
+            <a href="https://www.getsmarter.com/products/mit-sloan-artificial-intelligence-implications-for-business-strategy-online-program" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 4b -->
+      <div class="py-3" style="border-color: #D9D9D9;">
+        <div class="flex items-start gap-3">
+          <input type="checkbox" class="course-checkbox mt-1 w-5 h-5 rounded" data-course="4b">
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="font-semibold course-name" style="color: #0F253F;">AI-Driven Market Analysis & Prediction</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">Udemy</span>
+              <span class="text-xs px-2 py-0.5 rounded" style="background-color: #D9D9D9; color: #0F253F;">$10-20</span>
+            </div>
+            <p class="text-sm mb-1" style="color: #666666;">Predict brand sentiment impact of CSR programs, analyze competitor initiatives</p>
+            <a href="https://www.udemy.com/course/ai-driven-market-analysis-prediction-q/" target="_blank" class="text-xs hover:underline" style="color: #1F68C0;">View Course →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Wins -->
+      <div class="mt-4 rounded-lg p-3" style="background-color: #F5F7FA;">
+        <p class="text-xs font-semibold uppercase mb-2" style="color: #1F68C0;">Quick-Win Projects</p>
+        <p class="text-sm mb-1" style="color: #0F253F;">✓ Build C-suite presentation: 'AI-Powered CSR: Hit Goals While Reducing Costs 30%'</p>
+        <p class="text-sm" style="color: #0F253F;">✓ Create competitive analysis: CSR AI capabilities vs. industry competitors</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- YouTube Resources -->
+  <div class="bg-white rounded-xl shadow-lg p-6 mb-6 border" style="border-color: #D9D9D9;">
+    <h2 class="font-bold mb-4" style="color: #0F253F;">YouTube University: Ongoing Learning</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+      <a href="https://www.youtube.com/@mreflow" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">Matt Wolfe</p>
+        <p class="text-xs" style="color: #1F68C0;">AI Tools & Automation</p>
+      </a>
+      <a href="https://www.youtube.com/@aiexplained-official" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">AI Explained</p>
+        <p class="text-xs" style="color: #1F68C0;">AI Concepts Simplified</p>
+      </a>
+      <a href="https://www.youtube.com/@GuyInACube" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">Guy in a Cube</p>
+        <p class="text-xs" style="color: #1F68C0;">Power BI Tutorials</p>
+      </a>
+      <a href="https://www.youtube.com/@ai-foundations" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">AI Foundations</p>
+        <p class="text-xs" style="color: #1F68C0;">Custom GPT Building</p>
+      </a>
+      <a href="https://www.youtube.com/@esrigis" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">Esri</p>
+        <p class="text-xs" style="color: #1F68C0;">GIS & Community Mapping</p>
+      </a>
+      <a href="https://www.youtube.com/@HarvardBusinessReview" target="_blank" class="rounded-lg p-3 transition hover:shadow-md" style="background-color: #F5F7FA;">
+        <p class="font-semibold text-sm" style="color: #0F253F;">Harvard Business Review</p>
+        <p class="text-xs" style="color: #1F68C0;">AI Strategy</p>
+      </a>
+    </div>
+  </div>
+
+  <!-- Competitive Edge -->
+  <div class="gradient-header rounded-xl p-6 shadow-lg mb-6">
+    <h2 class="font-bold text-xl mb-4 text-white">The Competitive Edge</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
+      <div class="flex items-start gap-2">
+        <span style="color: #6EC1E4;">✓</span>
+        <p class="text-sm text-white opacity-90">Strategic: Present AI initiatives using frameworks leadership understands</p>
+      </div>
+      <div class="flex items-start gap-2">
+        <span style="color: #6EC1E4;">✓</span>
+        <p class="text-sm text-white opacity-90">Data-Driven: Prove CSR ROI with analytics, not just feel-good stories</p>
+      </div>
+      <div class="flex items-start gap-2">
+        <span style="color: #6EC1E4;">✓</span>
+        <p class="text-sm text-white opacity-90">Scalable: Automate operations across 3,000+ locations efficiently</p>
+      </div>
+      <div class="flex items-start gap-2">
+        <span style="color: #6EC1E4;">✓</span>
+        <p class="text-sm text-white opacity-90">Business-Aligned: Show how community impact drives brand value</p>
+      </div>
+    </div>
+    <div class="rounded-lg p-4 mt-4" style="background-color: rgba(110, 193, 228, 0.2);">
+      <p class="text-sm italic text-white">"Our AI-powered CSR operations will deliver 200M meals while reducing coordination costs, proving community investment generates measurable brand equity and operational efficiency."</p>
+    </div>
+  </div>
+
+  <!-- Investment Summary -->
+  <div class="bg-white rounded-xl shadow-lg p-6 mb-6 border" style="border-color: #D9D9D9;">
+    <h2 class="font-bold mb-4" style="color: #0F253F;">Investment Summary</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="rounded-lg p-4 border-l-4" style="background-color: #F5F7FA; border-color: #1F68C0;">
+        <p class="text-sm" style="color: #666666;">Corporate Investment</p>
+        <p class="text-2xl font-bold" style="color: #0F253F;">~$7,900</p>
+        <p class="text-xs" style="color: #1F68C0;">Harvard, Berkeley, MIT</p>
+      </div>
+      <div class="rounded-lg p-4 border-l-4" style="background-color: #F5F7FA; border-color: #6EC1E4;">
+        <p class="text-sm" style="color: #666666;">Self-Funded</p>
+        <p class="text-2xl font-bold" style="color: #0F253F;">~$350</p>
+        <p class="text-xs" style="color: #1F68C0;">Coursera, Udemy, Free</p>
+      </div>
+      <div class="rounded-lg p-4 border-l-4" style="background-color: #F5F7FA; border-color: #0F253F;">
+        <p class="text-sm" style="color: #666666;">Timeline</p>
+        <p class="text-2xl font-bold" style="color: #0F253F;">6 Months</p>
+        <p class="text-xs" style="color: #1F68C0;">Self-paced completion</p>
+      </div>
+    </div>
+    <div class="mt-4 p-4 rounded-lg" style="background-color: #0F253F;">
+      <p class="text-white text-sm"><span class="font-bold">Total Investment:</span> ~$8,250 <span class="opacity-70">(Most paid from corporate training budget)</span></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="text-center mt-6 mb-8">
+    <p class="font-semibold" style="color: #0F253F;">Questions? Schedule time with Latabia to discuss your implementation plan.</p>
+    <p class="mt-2" style="color: #1F68C0;">Cephus Business Consulting Inc.</p>
+  </div>
+
+  <!-- JavaScript for Progress Tracking -->
+  <script>
+    // Load saved progress from localStorage
+    document.addEventListener('DOMContentLoaded', function() {
+      const checkboxes = document.querySelectorAll('.course-checkbox');
+      const saved = JSON.parse(localStorage.getItem('cbc-roadmap-progress') || '{}');
+      
+      checkboxes.forEach(cb => {
+        const course = cb.dataset.course;
+        if (saved[course]) {
+          cb.checked = true;
+          cb.closest('.flex').querySelector('.course-name').classList.add('checked-course');
+        }
+      });
+      
+      updateProgress();
+    });
+
+    // Handle checkbox changes
+    document.querySelectorAll('.course-checkbox').forEach(cb => {
+      cb.addEventListener('change', function() {
+        const course = this.dataset.course;
+        const saved = JSON.parse(localStorage.getItem('cbc-roadmap-progress') || '{}');
+        saved[course] = this.checked;
+        localStorage.setItem('cbc-roadmap-progress', JSON.stringify(saved));
+        
+        const courseName = this.closest('.flex').querySelector('.course-name');
+        if (this.checked) {
+          courseName.classList.add('checked-course');
+        } else {
+          courseName.classList.remove('checked-course');
+        }
+        
+        updateProgress();
+      });
+    });
+
+    function updateProgress() {
+      const total = 11;
+      const completed = document.querySelectorAll('.course-checkbox:checked').length;
+      const percent = (completed / total) * 100;
+      
+      document.getElementById('progressBar').style.width = percent + '%';
+      document.getElementById('progressText').textContent = completed + ' of ' + total + ' courses completed';
+    }
+  </script>
+
+</body>
+</html>
